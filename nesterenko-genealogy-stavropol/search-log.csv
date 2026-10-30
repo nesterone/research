@@ -1,0 +1,13 @@
+search_id,timestamp,target_person_ids,research_goal,query,language_locale,source_or_domain,filters,result_status,artifact_ids,blocker,captcha_attempts,next_step
+S-0001,2026-10-30,P-0004,общий веб-поиск,Нестеренко Ставрополь родословная генеалогия форум ВГД,ru,WebSearch,,no-relevant,,,0,
+S-0002,2026-10-30,P-0004,ветеран Владимир Нестеренко,"""Нестеренко Владимир"" Ставрополь ветеран войны",ru,WebSearch,,no-relevant,,,0,
+S-0003,2026-10-30,,происхождение фамилии на Ставрополье,Нестеренко Ставропольская губерния переселенцы,ru,WebSearch; nashipredki.com,,"no-relevant (только Томская, Херсонская губ.)",,,0,
+S-0004,2026-10-30,,указатель ГАСК,ГАСК генеалогический запрос / база фамилий,ru,WebSearch → ok.ru → cloud.mail.ru,,found,A-0002;A-0003,,0,
+S-0005,2026-10-30,,выборка фамилии из базы ГАСК,фамилия содержит «естеренк»,ru,локально: ГАСК ФАМИЛИИ.xlsx,лист БАЗА,104 rows,A-0002,,0,
+S-0006,2026-10-30,P-0004,военные потери/учёт,"f=Нестеренко, ps=100, p=1..7",ru,obd-memorial.ru,pb= в GET игнорируется — фильтр места локально,partial: 700/≈12200; 25 по Ставрополью,A-0004,,0,
+S-0007,2026-10-30,P-0004,точечный запрос деда,f=Нестеренко n=Владимир,ru,obd-memorial.ru,,blocked (соединение сброшено после серии запросов),,yes,0,
+S-0008,2026-10-30,P-0004,участники ВОВ,pamyat-naroda.ru/heroes/?last_name=Нестеренко,ru,pamyat-naroda.ru,,blocked HTTP 403,,yes,0,
+S-0009,2026-10-30,P-0004,награды,podvignaroda.ru,ru,podvignaroda.ru,,blocked (нет соединения),,yes,0,
+S-0010,2026-10-30,P-0004,семейные страницы,moypolk.ru/search/soldiers?s=Нестеренко Владимир,ru,moypolk.ru,страница 1,5 тёзок без связи со Ставрополем на 1-й странице; дальнейший проход прерван прокси,,,0,
+S-0011,2026-10-30,,репрессии,ru.openlist.wiki,ru,openlist.wiki,,blocked HTTP 403,,yes,0,
+S-0012,2026-10-30,,метрические книги на FamilySearch,FamilySearch Stavropol metrical books,ru/en,WebSearch,,найдены только книги Ставропольского уезда Самарской губ. (другой Ставрополь),,,0,
