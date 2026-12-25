@@ -2,4 +2,4 @@ relationship_id,person_a_id,relationship_type,person_b_id,biological_legal_house
 R-0001,P-0002,parent-of,P-0001,unknown,C-0001,A-0001,,IG-USER,single-source,,Сообщение пользователя
 R-0002,P-0003,parent-of,P-0001,unknown,C-0002,A-0001,,IG-USER,single-source,,Сообщение пользователя
 R-0003,P-0004,parent-of,P-0002,unknown,C-0003,A-0001,,IG-USER,hypothesis,,Только отчество
-R-0004,P-0006,parent-of,P-0003,unknown,C-0003,A-0001,,IG-USER,hypothesis,,Только отчество
+R-0004,P-0006,parent-of,P-0003,unknown,C-0003;C-0006,A-0001;A-0005,,IG-USER,hypothesis,,Отчество и девичья фамилия матери (сообщение пользователя)
